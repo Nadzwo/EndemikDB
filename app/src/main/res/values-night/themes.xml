@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background Dark -->
+    <color name="bg_main">#1E1E1E</color>
+    <color name="bg_card">#2D2D2D</color>
+    <color name="bg_bottom_nav">#2D2D2D</color>
+
+    <!-- Text Dark -->
+    <color name="text_primary">#E0E0E0</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="text_hint">#777777</color>
+
+    <!-- Divider Dark -->
+    <color name="divider">#3D3D3D</color>
+    <color name="card_stroke">#3D3D3D</color>
+    <color name="search_stroke">#3D3D3D</color>
+</resources>

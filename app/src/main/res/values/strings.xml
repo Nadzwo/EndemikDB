@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EndemikDB</string>
+
+    <!-- Tab -->
+    <string name="tab_hewan">Hewan</string>
+    <string name="tab_tumbuhan">Tumbuhan</string>
+
+    <!-- Bottom Nav -->
+    <string name="title_home">Beranda</string>
+    <string name="title_favorite">Favorit</string>
+    <string name="title_credits">Tentang</string>
+    <string name="title_settings">Pengaturan</string>
+
+    <!-- Search -->
+    <string name="search_hint">Cari endemik...</string>
+
+    <!-- Splash -->
+    <string name="loading">Memuat data...</string>
+    <string name="error_connection">Gagal memuat data.\nPeriksa koneksi internet Anda.</string>
+    <string name="retry">Coba Lagi</string>
+
+    <!-- Empty State -->
+    <string name="no_data">Tidak ada data ditemukan</string>
+    <string name="empty_favorite">Belum ada favorit.\nTekan ❤️ di halaman detail.</string>
+
+    <!-- Detail -->
+    <string name="add_favorite">❤️ Tambah ke Favorit</string>
+    <string name="remove_favorite">💔 Hapus dari Favorit</string>
+    <string name="watch_video">🎬 Lihat Video</string>
+    <string name="asal">Asal</string>
+    <string name="sebaran">Sebaran</string>
+    <string name="deskripsi">Deskripsi</string>
+    <string name="status">Status</string>
+    <string name="famili">Famili</string>
+    <string name="genus">Genus</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="dark_mode_title">Mode Malam</string>
+    <string name="dark_mode_desc">Aktifkan tampilan gelap</string>
+    <string name="version_title">Versi Aplikasi</string>
+
+    <!-- Credits -->
+    <string name="credits_title">Tentang</string>
+    <string name="about_app_title">Tentang Aplikasi</string>
+    <string name="about_app_title_with_icon">📱 Tentang Aplikasi</string>
+    <string name="source_title_with_icon">📚 Sumber Data</string>
+    <string name="settings_title_with_icon">⚙️ Pengaturan</string>
+    <string name="dark_mode_title_with_icon">🌙 Mode Malam</string>
+    <string name="version_title_with_icon">ℹ️ Versi Aplikasi</string>
+    <string name="about_app_desc">Aplikasi database hewan dan tumbuhan endemik Indonesia yang terintegrasi dengan API.</string>
+    <string name="source_title">Sumber Data</string>
+    <string name="source_link">github.com/hendroprwk08/data_endemik</string>
+</resources>
